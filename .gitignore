@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+reports/report.html
+reports/api-report.html
+reports/ui-report.html
+.pytest_cache/
+.venv/
+venv/
